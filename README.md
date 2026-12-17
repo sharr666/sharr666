@@ -4,10 +4,17 @@
 
 **Independent AI Systems Architect & LLM Security Researcher**
 
+## Website & Prompt Resources
+
+- Website: https://poorhassan.cv
+- AI ATLAS — 666-Layer Prompt Engineering Architecture: https://poorhassan.cv
+- 666 Tourist Photo Prompts: https://poorhassan.cv/666-tourist-prompts
+- 500 Logo Prompts: https://poorhassan.cv/500-logo-prompts
+
 ## 1. Academic & Scientific Profiles
 
 - **ORCID iD:** [`0009-0004-9269-3912`](https://orcid.org/0009-0004-9269-3912)
-- **Contact Email:** `dr.metal69@gmail.com`
+- **Contact Email:** `support@poorhassan.cv`
 - **Profile Repository DOI (`sharr666/sharr666`):** [`10.5281/zenodo.24153117`](https://doi.org/10.5281/zenodo.24153117)
 - **Archival Research Identifiers:** [Zenodo `10.5281/zenodo.23758690`](https://zenodo.org/records/23758690) (Repository) · [Zenodo `10.5281/zenodo.24443696`](https://zenodo.org/records/24443696) (Philoprompts Preprint v2) · [Zenodo `10.5281/zenodo.24238946`](https://zenodo.org/records/24238946) (Philoprompts Dataset v1) · [OSF DOI `10.17605/OSF.IO/Y8J9G`](https://doi.org/10.17605/OSF.IO/Y8J9G)
 - **Open Science Framework (OSF):** [Researcher Profile (`23uab`)](https://osf.io/user/23uab) · [Archival Project (`y8j9g`)](https://osf.io/y8j9g/)
