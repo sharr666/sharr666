@@ -7,7 +7,8 @@
 ## Website & Prompt Resources
 
 - Website: https://poorhassan.cv
-- AI ATLAS — 666-Layer Prompt Engineering Architecture: https://poorhassan.cv
+- AI ATLAS — 666-Layer Prompt Engineering Architecture
+- Research (Philoprompts): https://poorhassan.cv/research/philoprompts
 - 666 Tourist Photo Prompts: https://poorhassan.cv/666-tourist-prompts
 - 500 Logo Prompts: https://poorhassan.cv/500-logo-prompts
 
