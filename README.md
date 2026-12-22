@@ -4,13 +4,15 @@
 
 **Independent AI Systems Architect & LLM Security Researcher**
 
+**TL;DR:** I research AI systems and LLM security, focusing on RAG quarantine and declarative prompt compilation. My main projects are Omega-Stack (`llm-security-and-streaming-benchmarks`) and the declarative prompt compiler (`declarative-prompt-compilation-and-agentic-systems`), alongside Philoprompts-v1.0. Contact: support@poorhassan.cv · https://poorhassan.cv
+
+Dr. Metal is my professional brand name; I work as an independent researcher and claim no university degree or institutional affiliation.
+
 ## Website & Prompt Resources
 
 - Website: https://poorhassan.cv
 - AI ATLAS — 666-Layer Prompt Engineering Architecture
 - Research (Philoprompts): https://poorhassan.cv/research/philoprompts
-- 666 Tourist Photo Prompts: https://poorhassan.cv/666-tourist-prompts
-- 500 Logo Prompts: https://poorhassan.cv/500-logo-prompts
 
 ## 1. Academic & Scientific Profiles
 
@@ -28,7 +30,7 @@
 | **[`llm-security-and-streaming-benchmarks`](https://github.com/sharr666/llm-security-and-streaming-benchmarks)** | Heuristic multi-document RAG quarantine prototype (Omega-Stack v2.2), bounded-memory streaming demonstrations (Python, C++/zlib, PyArrow Parquet, POSIX), and the Philoprompts-v1.0 exploratory research note. Experimental prototype; independent validation is not claimed. | [`DOI: 10.5281/zenodo.23758690`](https://zenodo.org/records/23758690)<br>`Apache-2.0` (Code) · `CC BY 4.0` (Docs & Corpus) |
 | **[`declarative-prompt-compilation-and-agentic-systems`](https://github.com/sharr666/declarative-prompt-compilation-and-agentic-systems)** | Deterministic AST/schema prompt compiler, five framing-profile labels (PICCO, COAST, CARE, GCT, KERNEL), exact-record split checks, and a bounded in-memory five-tier cognitive memory prototype. Experimental prototype; independent validation is not claimed. | [`DOI: 10.5281/zenodo.23762055`](https://zenodo.org/records/23762055)<br>`Apache-2.0` (Code) · `CC BY 4.0` (Docs) |
 
-## 2.5 Philoprompts-v1.0 — Exploratory Dataset & Research Note
+## 3. Philoprompts-v1.0 — Exploratory Dataset & Research Note
 
 - **Scholar Landing Page:** [Self-Intertwined Deconstructed Philoprompts (Philoprompts-v1.0)](https://sharr666.github.io/llm-security-and-streaming-benchmarks/philoprompts_scholar_page.html)
 - **Full Preprint (PDF):** [Philoprompts_v1_OSF_Preprint.pdf](https://sharr666.github.io/llm-security-and-streaming-benchmarks/Philoprompts_v1_OSF_Preprint.pdf)
@@ -38,14 +40,14 @@
 - **Intentional Gap (Option C, Author Decision — Nov 12, 2026):** Blocks `#0146–#0148` between Daftar 17 (Latin, ending at `#0145`) and Daftar 18 (Ancient Greek, starting at `#0149`) are preserved as intentional silence (`status = "INTENTIONAL_GAP"`). See `GAP_C_DECISION.md` in the Hugging Face dataset.
 - **Intended Use:** Exploratory test concept for **defensive-only** research on Non-BMP tokenization robustness, prompt-injection resistance, and semiotic deconstruction.
 
-## 3. Preprints, Research Notes & Datasets
+## 4. Preprints, Research Notes & Datasets
 
 - **[Exploratory Research Note / Preprint]** *Self-Intertwined Deconstructed Philoprompts: Morphemic Steganography, Non-BMP Ancient Script Tokenization, and Out-of-Distribution Alignment Stress-Testing in Large Language Models* (Nov 2026) — [Scholar Page](https://sharr666.github.io/llm-security-and-streaming-benchmarks/philoprompts_scholar_page.html) · [PDF](https://sharr666.github.io/llm-security-and-streaming-benchmarks/Philoprompts_v1_OSF_Preprint.pdf) · **Zenodo DOI:** [`10.5281/zenodo.24443696`](https://zenodo.org/records/24443696) · **OSF DOI:** [`10.17605/OSF.IO/Y8J9G`](https://doi.org/10.17605/OSF.IO/Y8J9G)
 - **[Exploratory Dataset]** *Philoprompts-v1.0: Defensive Multilingual and Ancient-Script Exploratory Corpus (563 blocks)* (Nov 2026) — [Hugging Face `Dr-Metal/philoprompts-v1`](https://huggingface.co/datasets/Dr-Metal/philoprompts-v1) · **Zenodo DOI:** [`10.5281/zenodo.24238946`](https://zenodo.org/records/24238946) · License: `CC BY 4.0`
 - **[Technical Report]** *Isolated Multi-Document Query Logic and Defense-in-Depth Architecture Against Distributed Indirect Prompt Injection in Agentic Workflows* (Oct 2026) — **Zenodo DOI:** [`10.5281/zenodo.23758690`](https://zenodo.org/records/23758690) · [`papers/OVERVIEW.md`](https://github.com/sharr666/llm-security-and-streaming-benchmarks/blob/main/papers/OVERVIEW.md)
 - **[Technical Report]** *From Heuristic Prompting to Declarative Compilation and Multi-Agent Cognitive Orchestration: A Systematic Survey* (Oct 2026) — Repository: [`declarative-prompt-compilation-and-agentic-systems`](https://github.com/sharr666/declarative-prompt-compilation-and-agentic-systems) · **Zenodo DOI:** [`10.5281/zenodo.23762055`](https://zenodo.org/records/23762055)
 
-## 4. Selected Certifications (7 Selected Credentials)
+## 5. Selected Certifications (7 Selected Credentials)
 
 Portfolio summary: **269 recorded entries** (21 professional programs + 113 individual credential-ID entries + 104 modular completions + 31 skill badges). These are category totals, not a deduplicated count. See [`CREDENTIALS_PORTFOLIO.md`](./CREDENTIALS_PORTFOLIO.md) for the method and itemized index.
 
@@ -60,3 +62,10 @@ Portfolio summary: **269 recorded entries** (21 professional programs + 113 indi
 | **Career Essentials in Generative AI** | Microsoft & LinkedIn | Oct 2025 | [`9e9e0493...58e05627`](https://www.linkedin.com/learning/certificates/9e9e0493783872d51508aec1fc079086464e6bb2a687f0d84dd374ce58e05627) |
 
 👉 **Full structured credentials portfolio and itemized index:** [`CREDENTIALS_PORTFOLIO.md`](./CREDENTIALS_PORTFOLIO.md)
+
+## 6. Prompt Resources
+
+- 666 Tourist Photo Prompts: https://poorhassan.cv/666-tourist-prompts
+- 500 Logo Prompts: https://poorhassan.cv/500-logo-prompts
+
+
